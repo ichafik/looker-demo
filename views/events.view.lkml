@@ -12,6 +12,7 @@ view: events {
     sql: ${TABLE}.browser ;;
   }
   dimension: city {
+    label: "test"
     type: string
     sql: ${TABLE}.city ;;
   }
